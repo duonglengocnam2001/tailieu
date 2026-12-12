@@ -1,135 +1,109 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Không gian Toán học - học liệu, bài giảng và tài liệu Toán học phổ thông, đại học.">
-  <title>Không gian Toán học | Học liệu & Bài giảng</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Không gian Toán học — Học liệu THPT, Đại học &amp; Tự học</title>
+  <meta name="description" content="Nền tảng học liệu Toán học tĩnh cho học sinh THPT, sinh viên đại học và người tự học. Tối ưu cho GitHub Pages." />
+  <meta property="og:title" content="Không gian Toán học" />
+  <meta property="og:description" content="Danh mục chuyên đề, đề cương và trang đọc công thức Toán học." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:opsz,wght@6..72,500;6..72,600&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
 </head>
 <body>
   <header class="site-header">
-    <div class="container nav-wrap">
-      <a class="brand" href="#trang-chu" aria-label="Không gian Toán học - Trang chủ">
-        <span class="brand-mark">∑</span>
-        <span><strong>KHÔNG GIAN</strong><small>TOÁN HỌC</small></span>
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-current="page">
+        <span class="brand-mark" aria-hidden="true">∑</span>
+        <span>Không gian Toán học</span>
       </a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Mở menu" aria-expanded="false">☰</button>
-      <nav class="main-nav" id="mainNav">
-        <a class="active" href="#trang-chu">Trang chủ</a>
-        <a href="#pho-thong">Toán phổ thông</a>
-        <a href="#dai-hoc">Toán đại học</a>
-        <a href="#tai-lieu">Thư viện</a>
-        <a href="#gioi-thieu">Giới thiệu</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Mở menu">
+        Menu
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Điều hướng chính">
+        <a href="./index.html" class="is-active" aria-current="page">Danh mục</a>
+        <a href="./doc-template.html">Bài đọc mẫu</a>
+        <a href="#huong-dan">Hướng dẫn</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="hero" id="trang-chu">
-      <div class="hero-pattern"></div>
-      <div class="container hero-content">
-        <div class="eyebrow"><span></span> HỌC LIỆU TOÁN HỌC</div>
-        <h1>Khám phá vẻ đẹp<br><em>của Toán học.</em></h1>
-        <p class="hero-lead">Một không gian học tập, nghiên cứu và chia sẻ tri thức Toán học — từ phổ thông đến đại học.</p>
-        <div class="hero-actions">
-          <a class="btn btn-light" href="#tai-lieu">Khám phá học liệu <span>↗</span></a>
-          <a class="text-link" href="#gioi-thieu">Tìm hiểu thêm <span>→</span></a>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Bản mẫu giao diện • Chưa gắn PDF thật</p>
+          <h1>Học liệu Toán học mạch lạc, ưu tiên trải nghiệm đọc</h1>
+          <p class="lead">
+            Tổ chức chuyên đề theo cấp học và chuyên ngành cho học sinh THPT, sinh viên đại học và người học độc lập.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#danh-muc">Khám phá danh mục</a>
+            <a class="btn btn-secondary" href="./doc-template.html">Xem trang đọc KaTeX</a>
+          </div>
         </div>
-        <div class="hero-note"><span class="note-line"></span> HỌC TẬP · TƯ DUY · KHÁM PHÁ</div>
-      </div>
-      <div class="hero-equation eq-one">∫ f(x) dx</div>
-      <div class="hero-equation eq-two">A · x = b</div>
-      <div class="hero-equation eq-three">lim&nbsp; x → ∞</div>
-    </section>
-
-    <section class="intro-strip">
-      <div class="container intro-grid">
-        <div><span class="strip-number">01</span><strong>Hệ thống</strong><small>Kiến thức được phân loại rõ ràng</small></div>
-        <div><span class="strip-number">02</span><strong>Trực quan</strong><small>Bài giảng và ví dụ dễ tiếp cận</small></div>
-        <div><span class="strip-number">03</span><strong>Chia sẻ</strong><small>Tài liệu phục vụ dạy và học</small></div>
+        <aside class="hero-panel" aria-label="Trạng thái kho tài liệu">
+          <h2>Trạng thái hiện tại</h2>
+          <ul class="status-list">
+            <li><strong>Cấu trúc:</strong> HTML / CSS / JS thuần</li>
+            <li><strong>Triển khai:</strong> GitHub Pages (<code>/tailieu/</code>)</li>
+            <li><strong>PDF:</strong> Đang ở giai đoạn template, chưa có link hỏng</li>
+          </ul>
+        </aside>
       </div>
     </section>
 
-    <section class="section container" id="pho-thong">
-      <div class="section-heading">
-        <div><div class="eyebrow dark">CHƯƠNG TRÌNH PHỔ THÔNG</div><h2>Toán phổ thông</h2></div>
-        <p>Hệ thống học liệu theo từng khối lớp, hỗ trợ ôn tập và phát triển tư duy toán học.</p>
-      </div>
-      <div class="class-grid">
-        <a class="class-card" href="#tai-lieu"><span class="class-label">KHỐI LỚP</span><strong>10</strong><span>Nền tảng & khám phá <b>↗</b></span></a>
-        <a class="class-card featured" href="#tai-lieu"><span class="class-label">KHỐI LỚP</span><strong>11</strong><span>Mở rộng & vận dụng <b>↗</b></span></a>
-        <a class="class-card" href="#tai-lieu"><span class="class-label">KHỐI LỚP</span><strong>12</strong><span>Tổng hợp & luyện tập <b>↗</b></span></a>
-      </div>
-    </section>
-
-    <section class="university-section" id="dai-hoc">
+    <section id="danh-muc" class="section">
       <div class="container">
-        <div class="section-heading light-heading">
-          <div><div class="eyebrow">CHƯƠNG TRÌNH ĐẠI HỌC</div><h2>Toán học nền tảng</h2></div>
-          <p>Tài liệu học tập và tham khảo dành cho sinh viên các ngành khoa học, kỹ thuật và kinh tế.</p>
+        <div class="section-head">
+          <div>
+            <h2>Danh mục học liệu</h2>
+            <p class="muted">Lọc theo cấp học hoặc tìm theo tên chuyên đề, từ khóa.</p>
+          </div>
+          <div class="search-box">
+            <label for="search-input" class="sr-only">Tìm kiếm học liệu</label>
+            <input id="search-input" type="search" placeholder="Tìm giải tích, ma trận, xác suất..." autocomplete="off" />
+          </div>
         </div>
-        <div class="subject-grid">
-          <article class="subject-card"><div class="subject-icon">▦</div><div><h3>Đại số tuyến tính</h3><p>Ma trận · Định thức · Không gian vector · Ánh xạ tuyến tính</p><a href="#tai-lieu">Xem học liệu <span>→</span></a></div></article>
-          <article class="subject-card"><div class="subject-icon">∫</div><div><h3>Giải tích</h3><p>Giới hạn · Đạo hàm · Tích phân · Chuỗi</p><a href="#tai-lieu">Xem học liệu <span>→</span></a></div></article>
-          <article class="subject-card"><div class="subject-icon">∑</div><div><h3>Đại số đại cương</h3><p>Nhóm · Vành · Trường · Module</p><a href="#tai-lieu">Xem học liệu <span>→</span></a></div></article>
-          <article class="subject-card"><div class="subject-icon">⌘</div><div><h3>Toán ứng dụng</h3><p>Mô hình toán · Xác suất · Thống kê</p><a href="#tai-lieu">Xem học liệu <span>→</span></a></div></article>
+
+        <div class="filter-bar" role="group" aria-label="Lọc theo cấp học">
+          <button class="chip is-active" type="button" data-level="all">Tất cả</button>
+          <button class="chip" type="button" data-level="thpt">THPT</button>
+          <button class="chip" type="button" data-level="dai-hoc">Đại học</button>
+          <button class="chip" type="button" data-level="tu-hoc">Tự học</button>
         </div>
+
+        <div id="catalog-grid" class="catalog-grid" aria-live="polite"></div>
+        <p id="empty-state" class="empty-state" hidden>Không tìm thấy chuyên đề phù hợp với bộ lọc hiện tại.</p>
       </div>
     </section>
 
-    <section class="section container library-section" id="tai-lieu">
-      <div class="section-heading">
-        <div><div class="eyebrow dark">KHO TRI THỨC</div><h2>Thư viện học liệu</h2></div>
-        <p>Tìm nhanh tài liệu theo tên môn học hoặc chủ đề.</p>
-      </div>
-      <div class="search-row">
-        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Tìm kiếm học liệu, môn học..." aria-label="Tìm kiếm học liệu"></label>
-        <span class="result-count" id="resultCount">4 học phần</span>
-      </div>
-      <div class="resource-grid" id="resourceGrid">
-        <article class="resource-card" data-search="đại số tuyến tính ma trận định thức vector">
-          <div class="resource-top"><span class="resource-tag">ĐẠI HỌC</span><span class="resource-symbol">▦</span></div>
-          <h3>Đại số tuyến tính</h3><p>Hệ thống kiến thức, ví dụ và bài tập cơ bản.</p>
-          <a href="documents/dai-so-tuyen-tinh.pdf" class="resource-link">Mở tài liệu <span>↗</span></a>
-        </article>
-        <article class="resource-card" data-search="giải tích giới hạn đạo hàm tích phân">
-          <div class="resource-top"><span class="resource-tag">ĐẠI HỌC</span><span class="resource-symbol">∫</span></div>
-          <h3>Giải tích</h3><p>Giới hạn, đạo hàm và tích phân một biến.</p>
-          <a href="documents/giai-tich.pdf" class="resource-link">Mở tài liệu <span>↗</span></a>
-        </article>
-        <article class="resource-card" data-search="toán lớp 10 phổ thông tọa độ hình học">
-          <div class="resource-top"><span class="resource-tag">PHỔ THÔNG</span><span class="resource-symbol">△</span></div>
-          <h3>Toán lớp 10</h3><p>Chuyên đề, bài tập và ứng dụng thực tế.</p>
-          <a href="documents/toan-lop-10.pdf" class="resource-link">Mở tài liệu <span>↗</span></a>
-        </article>
-        <article class="resource-card" data-search="đại số đại cương nhóm vành trường module">
-          <div class="resource-top"><span class="resource-tag">CHUYÊN SÂU</span><span class="resource-symbol">∑</span></div>
-          <h3>Đại số đại cương</h3><p>Các cấu trúc đại số và bài tập chuyên đề.</p>
-          <a href="documents/dai-so-dai-cuong.pdf" class="resource-link">Mở tài liệu <span>↗</span></a>
-        </article>
-      </div>
-      <p class="library-hint">Lưu ý: Các liên kết PDF là vị trí mẫu. Bạn có thể tải tài liệu của mình lên thư mục <code>documents</code> và đặt đúng tên file để sử dụng.</p>
-    </section>
-
-    <section class="about-section" id="gioi-thieu">
-      <div class="container about-inner">
-        <div class="about-mark">∴</div>
-        <div><div class="eyebrow">VỀ KHÔNG GIAN NÀY</div><h2>Toán học không chỉ là<br>những công thức.</h2><p>Đây là nơi tập hợp và chia sẻ học liệu Toán học, hướng đến việc xây dựng nền tảng kiến thức vững chắc, tư duy logic và khả năng vận dụng trong học tập, nghiên cứu.</p></div>
+    <section id="huong-dan" class="section section-alt">
+      <div class="container prose-narrow">
+        <h2>Quy ước khi thêm PDF thật</h2>
+        <p>
+          Đặt file vào thư mục <code>documents/</code> với tên không dấu (ví dụ <code>documents/dai-so-tuyen-tinh.pdf</code>),
+          sau đó cập nhật <code>pdfUrl</code> và <code>status: "ready"</code> trong <code>js/catalog.data.js</code>.
+        </p>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <a class="brand footer-brand" href="#trang-chu"><span class="brand-mark">∑</span><span><strong>KHÔNG GIAN</strong><small>TOÁN HỌC</small></span></a>
-      <p>Học tập · Tư duy · Khám phá</p>
-      <small>© <span id="year"></span> Không gian Toán học. Nội dung thuộc quyền của tác giả tương ứng.</small>
+      <p><strong>Không gian Toán học</strong> — Repository <code>tailieu</code>.</p>
+      <div class="footer-links">
+        <a href="./index.html">Danh mục</a>
+        <a href="./doc-template.html">Bài đọc mẫu</a>
+        <a href="./README.md">README</a>
+      </div>
     </div>
   </footer>
-  <script src="js/main.js"></script>
+
+  <script src="./js/catalog.data.js"></script>
+  <script src="./js/main.js"></script>
 </body>
 </html>
